@@ -1,0 +1,17 @@
+[
+  {
+    "sender": "maya@northstar.dev",
+    "subject": "Approval needed today for launch messaging",
+    "body": "Can you review and approve the launch email copy by 3 PM today? The campaign is scheduled for tomorrow morning and legal already signed off."
+  },
+  {
+    "sender": "billing@sassify.example",
+    "subject": "Your monthly invoice is ready",
+    "body": "Your invoice for this month is now available in your billing dashboard."
+  },
+  {
+    "sender": "founder@partner.example",
+    "subject": "Quick partnership idea",
+    "body": "Would you be open to a 20 minute call next week about a joint launch? I think our audiences overlap well."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PowerMail API",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["email_assistant.api:app", "--reload"],
+      "jinja": true,
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "name": "PowerMail CLI Analyze Demo",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "email_assistant.cli",
+      "args": ["analyze", "examples/demo_email.txt"],
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
